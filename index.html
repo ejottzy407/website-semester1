@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BOSZA STR  - jual dan beli akun free fire</title>
+  <style>
+    /* Reset & Dasar */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #0f111a;
+      color: #ffffff;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Navbar */
+    header {
+      background-color: #161926;
+      padding: 15px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #009dff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: #009dff;
+      letter-spacing: 1px;
+    }
+
+    .logo span {
+      color: #ffffff;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #009dff;
+    }
+
+    /* Hero Banner */
+    .hero {
+      background: linear-gradient(rgba(15, 17, 26, 0.75), rgba(15, 17, 26, 0.9)), 
+                  url(bg.jpeg) center/cover no-repeat;
+      text-align: center;
+      padding: 90px 20px;
+      border-bottom: 1px solid #252a40;
+    }
+
+    .hero h1 {
+      font-size: 2.8rem;
+      margin-bottom: 15px;
+      text-transform: uppercase;
+      color: #009dff;
+      text-shadow: 0 2px 10px rgba(255, 153, 0, 0.4);
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin: 0 auto 25px;
+      color: #cccccc;
+    }
+
+    .btn-primary {
+      background-color: #009dff;
+      color: #0f111a;
+      padding: 12px 30px;
+      font-weight: 700;
+      border-radius: 6px;
+      display: inline-block;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    .btn-primary:hover {
+      background-color: #e68a00;
+      transform: translateY(-2px);
+    }
+
+    /* Container & Section */
+    .container {
+      max-width: 1150px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    .section-title {
+      font-size: 1.8rem;
+      margin-bottom: 25px;
+      border-left: 5px solid #ff9900;
+      padding-left: 15px;
+      text-transform: uppercase;
+    }
+
+    /* Grid Produk */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background-color: #161926;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid #252a40;
+      transition: transform 0.3s, border-color 0.3s;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      border-color: #ff9900;
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-bottom: 1px solid #252a40;
+    }
+
+    .card-body {
+      padding: 20px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .badge {
+      background-color: #ff9900;
+      color: #0f111a;
+      font-size: 0.75rem;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 4px;
+      align-self: flex-start;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+
+    .card-title {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .card-desc {
+      font-size: 0.9rem;
+      color: #a0a5b8;
+      margin-bottom: 15px;
+    }
+
+    .card-price {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: #00e676;
+      margin-bottom: 15px;
+    }
+
+    .btn-buy {
+      background-color: #25d366;
+      color: #ffffff;
+      text-align: center;
+      padding: 10px;
+      border-radius: 6px;
+      font-weight: 700;
+      display: block;
+      transition: background 0.3s;
+    }
+
+    .btn-buy:hover {
+      background-color: #1ebe5d;
+    }
+
+    /* Cara Order */
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .step-box {
+      background-color: #161926;
+      padding: 25px;
+      border-radius: 10px;
+      border: 1px solid #252a40;
+      text-align: center;
+    }
+
+    .step-number {
+      width: 40px;
+      height: 40px;
+      background-color: #ff9900;
+      color: #0f111a;
+      font-weight: 800;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 15px;
+      font-size: 1.2rem;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #161926;
+      text-align: center;
+      padding: 25px 20px;
+      margin-top: 60px;
+      border-top: 1px solid #252a40;
+      color: #8c92a4;
+      font-size: 0.9rem;
+    }
+
+    /* Responsif HP */
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+      nav ul {
+        gap: 15px;
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <header>
+    <div class="logo">BOSZA<span>STR></div>
+    <nav>
+      <ul>
+        <li><a href="#diamond">STOK POLOSAN</a></li>
+        <li><a href="#akun">STOK GAGAH</a></li>
+        <li><a href="#cara-order">CARA MEMBELI</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Banner Utama -->
+  <section class="hero">
+    <h1>jual dan beli akun free fire</h1>
+    <p>Proses cepat 1-15 menit, aman 100% legal, dan harga termurah untuk para buyer!</p>
+    <a href="#diamond" class="btn-primary">jual dan beli sekarang</a>
+  </section>
+
+  <!-- Katalog Top Up Diamond -->
+  <section class="container" id="diamond">
+    <h2 class="section-title">ALL STOK POLOSAN</h2>
+    <div class="product-grid">
+
+      <!-- Produk 1 -->
+      <div class="card">
+        <img src="d:\Unduhan\WhatsApp Image 2026-12-07 at 09.08.37.jpeg" alt="140 Diamonds FF">
+        <div class="card-body">
+          <div>
+            <span class="badge"></span>
+            <h3 class="card-title">STOK SG TROMPET SEMI OLD</h3>
+            <p class="card-desc">spek lumayan untuk bermain rank atau cs rank</p>
+          </div>
+          <div>
+            <div class="card-price">Rp 80.000</div>
+<a href="https://wa.me/6285129947742?text=Halo%20kak%2C%20saya%20tertarik%20dengan%20produk%20ini.%20Boleh%20info%20lebih%20lanjut%3F" target="_blank">
+  Chat Sekarang
+</a>          </div>
+        </div>
+      </div>
+
+      <!-- Produk 2 -->
+      <div class="card">
+        <img src="d:\Unduhan\WhatsApp Image 2026-12-07 at 09.08.40.jpeg" alt="355 Diamonds FF">
+        <div class="card-body">
+          <div>
+            <span class="badge"></span>
+            <h3 class="card-title">STOK POLOSAN SG EVO</h3>
+            <p class="card-desc">spek cocok untuk player yang suka sg damage</p>
+          </div>
+          <div>
+            <div class="card-price">Rp 50.000</div>
+<a href="https://wa.me/6285129947742?text=Halo%20kak%2C%20saya%20tertarik%20dengan%20produk%20ini.%20Boleh%20info%20lebih%20lanjut%3F" target="_blank">
+  Chat Sekarang
+</a>          </div>
+        </div>
+      </div>
+
+      <!-- Produk 3 -->
+      <div class="card">
+        <img src="d:\Unduhan\WhatsApp Image 2026-12-07 at 09.08.38.jpeg" alt="720 Diamonds FF">
+        <div class="card-body">
+          <div>
+            <span class="badge"></span>
+            <h3 class="card-title">STOK ANIMASI GOJO SG LUMUT SAMA AQUA</h3>
+            <p class="card-desc">spek elit cs rank</p>
+          </div>
+          <div>
+            <div class="card-price">Rp 100.000</div>
+<a href="https://wa.me/6285129947742?text=Halo%20kak%2C%20saya%20tertarik%20dengan%20produk%20ini.%20Boleh%20info%20lebih%20lanjut%3F" target="_blank">
+  Chat Sekarang
+</a>          </div>
+        </div>
+      </div>
+
+      <!-- Produk 4 -->
+      <div class="card">
+        <img src="d:\Unduhan\WhatsApp Image 2026-12-07 at 09.08.36.jpeg" alt="Membership Mingguan">
+        <div class="card-body">
+          <div>
+            <span class="badge"></span>
+            <h3 class="card-title">STOK POLOSAN LUMUT</h3>
+            <p class="card-desc">spek cocok untuk pemula yang ingin menggunakan sg berskin</p>
+          </div>
+          <div>
+            <div class="card-price">Rp 30.000</div>
+<a href="https://wa.me/6285129947742?text=Halo%20kak%2C%20saya%20tertarik%20dengan%20produk%20ini.%20Boleh%20info%20lebih%20lanjut%3F" target="_blank">
+  Chat Sekarang
+</a>          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Katalog Jual Akun FF -->
+  <section class="container" id="akun">
+    <h2 class="section-title">ALL STOK GAGAH </h2>
+    <div class="product-grid"></div>
+
+      <!-- Akun 1 -->
+      <div class="card">
+        <img src="d:\Unduhan\WhatsApp Image 2026-12-07 at 09.09.51.jpeg" alt="Akun FF Sultan">
+        <div class="card-body">
+          <div>
+            <span class="badge">PREM 8</span>
+            <h3 class="card-title">STOK GOIB & GAGAH MAX 6</h3>
+            <p class="card-desc">spek sg opm repper max 6 vault tw 1k</p>
+          </div>
+          <div>
+            <div class="card-price">RP  900.000</div>
+            <a href="https://wa.me/6285129947742?text=Halo%20kak%2C%20saya%20tertarik%20dengan%20produk%20ini.%20Boleh%20info%20lebih%20lanjut%3F" target="_blank">
+  Chat Sekarang
+</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Akun 2 -->
+      <div class="card">
+        <img src="d:\Unduhan\WhatsApp Image 2026-12-07 at 09.09.52.jpeg" alt="Akun FF Old">
+        <div class="card-body">
+          <div>
+            <span class="badge">PREM 8</span>
+            <h3 class="card-title">STOK FJ V1 & RUKO</h3>
+            <p class="card-desc"></p>
+          </div>
+          <div>
+            <div class="card-price">Rp 850.000</div>
+          <a href="https://wa.me/6285129947742?text=Halo%20kak%2C%20saya%20tertarik%20dengan%20produk%20ini.%20Boleh%20info%20lebih%20lanjut%3F" target="_blank">
+  Chat Sekarang
+</a>          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Cara Order -->
+  <section class="container" id="cara-order">
+    <h2 class="section-title">Cara membeli</h2>
+    <div class="steps">
+      <div class="step-box">
+        <div class="step-number">1</div>
+        <h3>Pilih Produk</h3>
+        <p>Pilih nominal atau akun FF yang ingin kamu beli.</p>
+      </div>
+      <div class="step-box">
+        <div class="step-number">2</div>
+        <h3>Klik Beli</h3>
+        <p>Klik tombol WhatsApp untuk terhubung langsung dengan admin.</p>
+      </div>
+      <div class="step-box">
+        <div class="step-number">3</div>
+        <h3>Lakukan Pembayaran</h3>
+        <p>Bayar via DANA, OVO, GoPay, QRIS, atau Transfer Bank.</p>
+      </div>
+      <div class="step-box">
+        <div class="step-number">4</div>
+        <h3>Pesanan Diproses</h3>
+        <p>data akun langsung dikirim.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 BOSZA STR. BEE SMART BUYER</p>
+  </footer>
+
+</body>
+</html>
